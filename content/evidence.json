@@ -1,0 +1,218 @@
+{
+  "ud-p03": {
+    "src": "assets/research/ud-p03.webp",
+    "full": "assets/research/ud-p03.png",
+    "width": 1200,
+    "height": 675,
+    "page": 3,
+    "source": "UD眼线笔study.pdf",
+    "excerpt": false
+  },
+  "ud-p04": {
+    "src": "assets/research/ud-p04.webp",
+    "full": "assets/research/ud-p04.png",
+    "width": 1200,
+    "height": 675,
+    "page": 4,
+    "source": "UD眼线笔study.pdf",
+    "excerpt": false
+  },
+  "ud-p07": {
+    "src": "assets/research/ud-p07.webp",
+    "full": "assets/research/ud-p07.png",
+    "width": 1200,
+    "height": 675,
+    "page": 7,
+    "source": "UD眼线笔study.pdf",
+    "excerpt": false
+  },
+  "ud-p09": {
+    "src": "assets/research/ud-p09.webp",
+    "full": "assets/research/ud-p09.png",
+    "width": 1200,
+    "height": 675,
+    "page": 9,
+    "source": "UD眼线笔study.pdf",
+    "excerpt": false
+  },
+  "ud-p12": {
+    "src": "assets/research/ud-p12.webp",
+    "full": "assets/research/ud-p12.png",
+    "width": 1200,
+    "height": 675,
+    "page": 12,
+    "source": "UD眼线笔study.pdf",
+    "excerpt": false
+  },
+  "ud-p16": {
+    "src": "assets/research/ud-p16.webp",
+    "full": "assets/research/ud-p16.png",
+    "width": 1200,
+    "height": 675,
+    "page": 16,
+    "source": "UD眼线笔study.pdf",
+    "excerpt": false
+  },
+  "shu-p01": {
+    "src": "assets/research/shu-p01.webp",
+    "full": "assets/research/shu-p01.png",
+    "width": 1200,
+    "height": 1696,
+    "page": 1,
+    "source": "2.0植村秀Y27年框.pdf",
+    "excerpt": false
+  },
+  "shu-p19": {
+    "src": "assets/research/shu-p19.webp",
+    "full": "assets/research/shu-p19.png",
+    "width": 1200,
+    "height": 1696,
+    "page": 19,
+    "source": "2.0植村秀Y27年框.pdf",
+    "excerpt": false
+  },
+  "shu-p20": {
+    "src": "assets/research/shu-p20.webp",
+    "full": "assets/research/shu-p20.png",
+    "width": 1200,
+    "height": 619,
+    "page": 20,
+    "source": "2.0植村秀Y27年框.pdf",
+    "excerpt": true
+  },
+  "shu-p29": {
+    "src": "assets/research/shu-p29.webp",
+    "full": "assets/research/shu-p29.png",
+    "width": 1200,
+    "height": 759,
+    "page": 29,
+    "source": "2.0植村秀Y27年框.pdf",
+    "excerpt": true
+  },
+  "shu-p35": {
+    "src": "assets/research/shu-p35.webp",
+    "full": "assets/research/shu-p35.png",
+    "width": 1200,
+    "height": 1696,
+    "page": 35,
+    "source": "2.0植村秀Y27年框.pdf",
+    "excerpt": false
+  },
+  "shu-p39": {
+    "src": "assets/research/shu-p39.webp",
+    "full": "assets/research/shu-p39.png",
+    "width": 1200,
+    "height": 1696,
+    "page": 39,
+    "source": "2.0植村秀Y27年框.pdf",
+    "excerpt": false
+  },
+  "shu-p40": {
+    "src": "assets/research/shu-p40.webp",
+    "full": "assets/research/shu-p40.png",
+    "width": 1200,
+    "height": 1696,
+    "page": 40,
+    "source": "2.0植村秀Y27年框.pdf",
+    "excerpt": false
+  },
+  "lp-p02": {
+    "src": "assets/research/lp-p02.webp",
+    "full": "assets/research/lp-p02.png",
+    "width": 1200,
+    "height": 675,
+    "page": 2,
+    "source": "LA PRAIRIE SC SOCIAL PLAN  (1).pdf",
+    "excerpt": false
+  },
+  "lp-p03": {
+    "src": "assets/research/lp-p03.webp",
+    "full": "assets/research/lp-p03.png",
+    "width": 1200,
+    "height": 675,
+    "page": 3,
+    "source": "LA PRAIRIE SC SOCIAL PLAN  (1).pdf",
+    "excerpt": false
+  },
+  "lp-p06": {
+    "src": "assets/research/lp-p06.webp",
+    "full": "assets/research/lp-p06.png",
+    "width": 1200,
+    "height": 675,
+    "page": 6,
+    "source": "LA PRAIRIE SC SOCIAL PLAN  (1).pdf",
+    "excerpt": false
+  },
+  "lp-p09": {
+    "src": "assets/research/lp-p09.webp",
+    "full": "assets/research/lp-p09.png",
+    "width": 1200,
+    "height": 675,
+    "page": 9,
+    "source": "LA PRAIRIE SC SOCIAL PLAN  (1).pdf",
+    "excerpt": false
+  },
+  "lp-p10": {
+    "src": "assets/research/lp-p10.webp",
+    "full": "assets/research/lp-p10.png",
+    "width": 1200,
+    "height": 425,
+    "page": 10,
+    "source": "LA PRAIRIE SC SOCIAL PLAN  (1).pdf",
+    "excerpt": true
+  },
+  "lp-p11": {
+    "src": "assets/research/lp-p11.webp",
+    "full": "assets/research/lp-p11.png",
+    "width": 1200,
+    "height": 675,
+    "page": 11,
+    "source": "LA PRAIRIE SC SOCIAL PLAN  (1).pdf",
+    "excerpt": true
+  },
+  "lp-p20": {
+    "src": "assets/research/lp-p20.webp",
+    "full": "assets/research/lp-p20.png",
+    "width": 1200,
+    "height": 675,
+    "page": 20,
+    "source": "LA PRAIRIE SC SOCIAL PLAN  (1).pdf",
+    "excerpt": false
+  },
+  "sunscreen-p23": {
+    "src": "assets/research/sunscreen-p23.webp",
+    "full": "assets/research/sunscreen-p23.png",
+    "width": 1200,
+    "height": 675,
+    "page": 23,
+    "source": "野王防晒竞品分析补充作业.pdf",
+    "excerpt": false
+  },
+  "sunscreen-p28": {
+    "src": "assets/research/sunscreen-p28.webp",
+    "full": "assets/research/sunscreen-p28.png",
+    "width": 1200,
+    "height": 675,
+    "page": 28,
+    "source": "野王防晒竞品分析补充作业.pdf",
+    "excerpt": false
+  },
+  "zhangxiaomi-p01": {
+    "src": "assets/research/zhangxiaomi-p01.webp",
+    "full": "assets/research/zhangxiaomi-p01.png",
+    "width": 1200,
+    "height": 675,
+    "page": 1,
+    "source": "张小米锅巴小红书12-1月种草方案（补）.pptx",
+    "excerpt": false
+  },
+  "zhangxiaomi-p02": {
+    "src": "assets/research/zhangxiaomi-p02.webp",
+    "full": "assets/research/zhangxiaomi-p02.png",
+    "width": 1200,
+    "height": 412,
+    "page": 2,
+    "source": "张小米锅巴小红书12-1月种草方案（补）.pptx",
+    "excerpt": true
+  }
+}
